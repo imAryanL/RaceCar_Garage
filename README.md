@@ -51,8 +51,8 @@ An interactive web application that allows users to create and manage their virt
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/imAryanL/race-car-garage.git
-   cd race-car-garage
+   git clone https://github.com/imAryanL/racecar_garage.git
+   cd race-car_garage
    ```
 
 2. **Install dependencies**:
@@ -87,33 +87,6 @@ An interactive web application that allows users to create and manage their virt
 - **Interactive Elements** - Hover effects and smooth animations
 - **Card Components** - Visually appealing vehicle display format
 
-## 🎯 Learning Outcomes
-
-This project demonstrates:
-- **Backend Integration** - Supabase database and data persistence
-- **Full CRUD Operations** - Complete data management capabilities
-- **React State Management** - Complex application state with database sync
-- **User Experience Design** - Intuitive interfaces and smooth interactions
-- **Data Persistence** - Cloud-based storage and synchronization
-- **Modern Web Development** - Professional-grade application architecture
-
-## ⭐ Why This Project Stands Out
-
-- **Full-Stack Capabilities** - Frontend and backend integration
-- **Real Database** - Supabase cloud database for production-ready apps
-- **Complete CRUD** - Full Create, Read, Update, Delete functionality
-- **Professional Design** - Modern dark theme with smooth animations
-- **User-Centric** - Intuitive interface for managing vehicle collections
-- **Scalable Architecture** - Cloud-based solution that can grow
-
-## 🔮 Future Enhancements
-
-- **User Authentication** - Individual user accounts and collections
-- **Advanced Filtering** - Sort and filter cars by various attributes
-- **Image Uploads** - Add custom car images and graphics
-- **Performance Metrics** - Track and compare car statistics
-- **Social Features** - Share collections with other racing enthusiasts
-- **Mobile App** - React Native version for mobile devices
 
 ## 📱 Browser Compatibility
 
