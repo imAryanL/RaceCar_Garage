@@ -4,7 +4,7 @@ An interactive web application that allows users to create and manage their virt
 
 ![Race Car Garage Demo](https://github.com/user-attachments/assets/eecd74d2-cae7-4e69-a165-f8628380ae69)
 
-*Build your dream racing collection! ��✨*
+*Build your dream racing collection! 🏎️✨*
 
 ## ✨ Features
 
@@ -24,7 +24,7 @@ An interactive web application that allows users to create and manage their virt
 
 ### **Data Persistence**
 - **Supabase Backend** - Secure cloud database for data storage
-- **Real-time Updates** - Immediate reflection of changes across the app
+- **Immediate Updates** - Changes reflect across the app after refresh
 - **User Collections** - Persistent storage of vehicle collections
 - **Data Integrity** - Safe and reliable data management
 
@@ -35,7 +35,7 @@ An interactive web application that allows users to create and manage their virt
 - **CSS3** - Modern styling with dark theme and animations
 - **JavaScript (ES6+)** - Modern JavaScript features and async operations
 - **Vite** - Fast build tool for development and production
-- **Database Integration** - Real-time data synchronization and CRUD operations
+- **Database Integration** - Data synchronization and CRUD operations
 
 ## 🎮 How to Use
 
@@ -67,14 +67,7 @@ An interactive web application that allows users to create and manage their virt
 
 4. **Open your browser** and navigate to `http://localhost:5173`
 
-### **Alternative Commands**
-
-If `npm run dev` doesn't work, try:
-```bash
-npm start
-```
-
-##️ Architecture
+## Architecture
 
 ### **Component Structure**
 - **Create Form** - Add new racing vehicles with custom attributes
@@ -86,7 +79,6 @@ npm start
 ### **Data Management**
 - **Supabase Integration** - Cloud database for persistent storage
 - **CRUD Operations** - Create, Read, Update, Delete functionality
-- **Real-time Sync** - Immediate updates across the application
 - **State Management** - React hooks for dynamic data handling
 
 ### **User Interface**
@@ -98,7 +90,7 @@ npm start
 ## 🎯 Learning Outcomes
 
 This project demonstrates:
-- **Backend Integration** - Supabase database and real-time data
+- **Backend Integration** - Supabase database and data persistence
 - **Full CRUD Operations** - Complete data management capabilities
 - **React State Management** - Complex application state with database sync
 - **User Experience Design** - Intuitive interfaces and smooth interactions
