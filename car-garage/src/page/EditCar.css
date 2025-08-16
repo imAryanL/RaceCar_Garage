@@ -1,0 +1,125 @@
+.edit-car-container {
+  padding: 0.5rem 1rem; /* Reduced top padding */
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.edit-car-container h2 {
+  color: #ff3e3e;
+  margin-top: 0.5rem; /* Reduced top margin */
+  margin-bottom: 1.0rem; /* Slightly reduced bottom margin */
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Reusing car-form styles from CreateCar.css */
+.car-form {
+  background-color: #696773;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #aaa;
+}
+
+.delete-section {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.delete-btn {
+  background: linear-gradient(45deg, #ff3e3e, #ff6b6b);
+  color: white;
+  border: none;
+  padding: 0.8em 1.5em;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 62, 62, 0.4);
+  background: linear-gradient(45deg, #e62e2e, #e65b5b);
+}
+
+
+/* Custom delete confirmation dialog */
+.delete-confirm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.delete-confirm-dialog {
+  background: #2a2a2a;
+  border-radius: 10px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  border-left: 4px solid #ff3e3e;
+}
+
+.delete-confirm-dialog h3 {
+  color: #ff3e3e;
+  margin-top: 0;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+}
+
+.delete-confirm-dialog p {
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.delete-confirm-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.confirm-yes-btn {
+  background: linear-gradient(45deg, #ff3e3e, #ff6b6b);
+  color: white;
+  border: none;
+  padding: 0.8em 1.5em;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.confirm-yes-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 62, 62, 0.4);
+}
+
+.confirm-no-btn {
+  background: linear-gradient(45deg, #444, #666);
+  color: white;
+  border: none;
+  padding: 0.8em 1.5em;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.confirm-no-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(100, 100, 100, 0.4);
+}

@@ -1,0 +1,85 @@
+.create-car-container {
+  padding: 0.5rem 1rem; /* Reduced top padding */
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.create-car-container h2 {
+  color: #ff3e3e;
+  margin-top: 0.5rem; /* Added top margin */
+  margin-bottom: 1rem; /* Reduced bottom margin */
+  font-size: 2rem;
+  text-align: center;
+}
+
+.car-form {
+  background-color: #3f328b;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #ddd;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: white;
+  font-size: 1rem;
+}
+
+.form-group input[type="color"] {
+  height: 40px;
+  padding: 0.2rem;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.submit-btn {
+  background: linear-gradient(45deg, #ff3e3e, #ff6b6b);
+  color: white;
+  border: none;
+  padding: 0.8em 1.5em;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 62, 62, 0.4);
+}
+
+.cancel-btn {
+  background: linear-gradient(45deg, #444, #666);
+  color: white;
+  border: none;
+  padding: 0.8em 1.5em;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cancel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(100, 100, 100, 0.4);
+}
